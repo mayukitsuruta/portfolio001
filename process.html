@@ -1,0 +1,776 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>制作プロセス - Portfolio</title>
+    <link
+      href="https://fonts.googleapis.com/css?family=Cinzel+Decorative"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ハンバーガーメニュー -->
+    <nav class="nav">
+      <div class="nav-toggle" id="navToggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+      <div class="nav-menu" id="navMenu">
+        <ul>
+          <li><a href="index.html#home" class="nav-link">top</a></li>
+          <li><a href="index.html#works" class="nav-link">works</a></li>
+          <li><a href="process.html" class="nav-link">process</a></li>
+          <li><a href="index.html#profile" class="nav-link">profile</a></li>
+          <li><a href="index.html#contact" class="nav-link">contact</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- メインコンテナ -->
+    <div class="container" id="container">
+      <!-- Project 01 プロセスセクション -->
+      <section class="section process-project-section" id="project1-process">
+        <div class="process-project-header">
+          <h2 class="process-project-title">Project 01 - Artist-site</h2>
+        </div>
+        <div class="process-horizontal-scroll" id="project1-scroll">
+          <div class="process-step">
+            <div class="process-container">
+              <div class="process-image-wrapper">
+                <img
+                  src="./images/sakuhinn.png"
+                  alt="デザイン画像"
+                  class="process-image"
+                />
+              </div>
+              <div class="process-text-wrapper">
+                <h2 class="process-title">01. デザイン</h2>
+                <p class="process-description">
+                  Figmaを使用してワイヤーフレームとデザインを作成しました。<br />
+                  アーティストの世界観を表現するため、色彩とタイポグラフィを重視しました。
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="process-step">
+            <div class="process-container">
+              <div class="process-image-wrapper">
+                <img
+                  src="./images/sakuhinn.png"
+                  alt="コーディング画像"
+                  class="process-image"
+                />
+              </div>
+              <div class="process-text-wrapper">
+                <h2 class="process-title">02. コーディング</h2>
+                <p class="process-description">
+                  HTML、CSS、JavaScriptを使用して実装しました。<br />
+                  アーティストの伝えたい情報に優先順位をつけて、的確に伝わるようにアニメーションの使い所や表示順を工夫しました。
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="process-step">
+            <div class="process-container">
+              <div class="process-image-wrapper">
+                <img
+                  src="./images/sakuhinn.png"
+                  alt="完成画像"
+                  class="process-image"
+                />
+              </div>
+              <div class="process-text-wrapper">
+                <h2 class="process-title">03. 完成</h2>
+                <p class="process-description">
+                  デザインからコーディングまで一貫して制作し、完成させました。<br />
+                  アーティストの世界観を表現したサイトが完成しました。
+                </p>
+                <a
+                  href="https://mayukitsuruta.github.io/Artist-REIRIE-001/"
+                  class="site-button"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >サイトを見る</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="process-nav-buttons">
+          <button
+            class="process-prev-btn"
+            onclick="scrollProcess('project1-scroll', -1)"
+          >
+            前へ
+          </button>
+          <button
+            class="process-next-btn"
+            onclick="scrollProcess('project1-scroll', 1)"
+          >
+            次へ
+          </button>
+        </div>
+      </section>
+
+      <!-- Project 02 プロセスセクション -->
+      <section class="section process-project-section" id="project2-process">
+        <div class="process-project-header">
+          <h2 class="process-project-title">Project 02 - toyama-guide-site</h2>
+        </div>
+        <div class="process-horizontal-scroll" id="project2-scroll">
+          <div class="process-step">
+            <div class="process-container">
+              <div class="process-image-wrapper">
+                <img
+                  src="./images/sakuhinn2map.png"
+                  alt="デザイン画像"
+                  class="process-image"
+                />
+              </div>
+              <div class="process-text-wrapper">
+                <h2 class="process-title">01. デザイン</h2>
+                <p class="process-description">
+                  地元富山県の観光サイトのデザインを作成しました。<br />
+                  ターゲットが若者層なので、SNS世代に合わせた視覚情報を重視したマップ型観光サイトのデザインにしました。<br />フォントや色彩も画像に意識が行きやすいように、親しみやすくシンプルにしました。
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="process-step">
+            <div class="process-container">
+              <div class="process-image-wrapper">
+                <img
+                  src="./images/sakuhinn2favorite.png"
+                  alt="コーディング画像"
+                  class="process-image"
+                />
+              </div>
+              <div class="process-text-wrapper">
+                <h2 class="process-title">02. コーディング</h2>
+                <p class="process-description">
+                  HTML、CSS、JavaScriptを使用して実装しました。<br />
+                  マップのボタンクリックの際にズームするアニメーションや、観光地にお気に入り登録をできるようにし、ユーザーの使用感を向上させました。
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="process-step">
+            <div class="process-container">
+              <div class="process-image-wrapper">
+                <img
+                  src="./images/sakuhinn2.png"
+                  alt="完成画像"
+                  class="process-image"
+                />
+              </div>
+              <div class="process-text-wrapper">
+                <h2 class="process-title">03. 完成</h2>
+                <p class="process-description">
+                  地元の魅力を伝えるサイトが完成しました。
+                </p>
+                <a
+                  href="https://mayukitsuruta.github.io/syuupure_toyama/"
+                  class="site-button"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >サイトを見る</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="process-nav-buttons">
+          <button
+            class="process-prev-btn"
+            onclick="scrollProcess('project2-scroll', -1)"
+          >
+            前へ
+          </button>
+          <button
+            class="process-next-btn"
+            onclick="scrollProcess('project2-scroll', 1)"
+          >
+            次へ
+          </button>
+        </div>
+      </section>
+
+      <!-- Project 03 プロセスセクション -->
+      <section class="section process-project-section" id="project3-process">
+        <div class="process-project-header">
+          <h2 class="process-project-title">Project 03 - minigame-site</h2>
+        </div>
+        <div class="process-horizontal-scroll" id="project3-scroll">
+          <div class="process-step">
+            <div class="process-container">
+              <div class="process-image-wrapper">
+                <img
+                  src="./images/sakuhinn3.png"
+                  alt="デザイン画像"
+                  class="process-image"
+                />
+              </div>
+              <div class="process-text-wrapper">
+                <h2 class="process-title">01. デザイン</h2>
+                <p class="process-description">
+                  ミニゲームのデザインなので、一眼でルールがわかりやすくシンプルなデザインにしてあります。
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="process-step">
+            <div class="process-container">
+              <div class="process-image-wrapper">
+                <img
+                  src="./images/sakuhinn3game.png"
+                  alt="コーディング画像"
+                  class="process-image"
+                />
+              </div>
+              <div class="process-text-wrapper">
+                <h2 class="process-title">02. コーディング</h2>
+                <p class="process-description">
+                  JavaScriptを使用してミニゲームを実装しました。<br />
+                  障害物をどのくらい用意し、何秒ごとに表示するかなどの微調整が難しかったです。
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="process-step">
+            <div class="process-container">
+              <div class="process-image-wrapper">
+                <img
+                  src="./images/sakuhinn3.png"
+                  alt="完成画像"
+                  class="process-image"
+                />
+              </div>
+              <div class="process-text-wrapper">
+                <h2 class="process-title">03. 完成</h2>
+                <p class="process-description">
+                  JavaScriptの基礎を学びながら完成させました。
+                </p>
+                <a
+                  href="https://mayukitsuruta.github.io/JS-minigame01"
+                  class="site-button"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >サイトを見る</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="process-nav-buttons">
+          <button
+            class="process-prev-btn"
+            onclick="scrollProcess('project3-scroll', -1)"
+          >
+            前へ
+          </button>
+          <button
+            class="process-next-btn"
+            onclick="scrollProcess('project3-scroll', 1)"
+          >
+            次へ
+          </button>
+        </div>
+      </section>
+
+      <!-- Project 04 プロセスセクション -->
+      <section class="section process-project-section" id="project4-process">
+        <div class="process-project-header">
+          <h2 class="process-project-title">Project 04 - group-work</h2>
+        </div>
+        <div class="process-horizontal-scroll" id="project4-scroll">
+          <div class="process-step">
+            <div class="process-container">
+              <div class="process-image-wrapper-multiple">
+                <div class="image-carousel" id="project4-design-carousel">
+                  <div class="carousel-image-item">
+                    <img
+                      src="./images/sakuhinn4design.png"
+                      alt="デザイン画像1"
+                      class="process-image"
+                    />
+                  </div>
+                  <div class="carousel-image-item">
+                    <img
+                      src="./images/sakuhinn4home1.png"
+                      alt="デザイン画像2"
+                      class="process-image"
+                    />
+                  </div>
+                  <div class="carousel-image-item">
+                    <img
+                      src="./images/sakuhinn4home2.png"
+                      alt="デザイン画像3"
+                      class="process-image"
+                    />
+                  </div>
+                </div>
+                <button
+                  class="carousel-prev-btn"
+                  onclick="scrollCarousel('project4-design-carousel', -1)"
+                >
+                  <svg
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M15 18L9 12L15 6"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </button>
+                <button
+                  class="carousel-next-btn"
+                  onclick="scrollCarousel('project4-design-carousel', 1)"
+                >
+                  <svg
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M9 18L15 12L9 6"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </button>
+              </div>
+              <div class="process-text-wrapper">
+                <h2 class="process-title">01. デザイン</h2>
+                <p class="process-description">
+                  グループで新宿紹介サイトのデザインを作成しました。<br />
+                  チームのメンバーとfigma上でやり取りし、それぞれデザイン案を持ち寄りました。<br />
+                  トップページはマウスをホバーすると画像が変わり、宇宙人のイラストがそれぞれ描かれているPOPなデザインになっています。
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="process-step">
+            <div class="process-container">
+              <div class="process-image-wrapper-multiple">
+                <div class="image-carousel" id="project4-coding-carousel">
+                  <div class="carousel-image-item">
+                    <img
+                      src="./images/sakuhinn4-2.png"
+                      alt="コーディング画像1"
+                      class="process-image"
+                    />
+                  </div>
+                  <div class="carousel-image-item">
+                    <img
+                      src="./images/sakuhinn4-2-2.png"
+                      alt="コーディング画像2"
+                      class="process-image"
+                    />
+                  </div>
+                </div>
+                <button
+                  class="carousel-prev-btn"
+                  onclick="scrollCarousel('project4-coding-carousel', -1)"
+                >
+                  <svg
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M15 18L9 12L15 6"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </button>
+                <button
+                  class="carousel-next-btn"
+                  onclick="scrollCarousel('project4-coding-carousel', 1)"
+                >
+                  <svg
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M9 18L15 12L9 6"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </button>
+              </div>
+              <div class="process-text-wrapper">
+                <h2 class="process-title">02. コーディング</h2>
+                <p class="process-description">
+                  各自が担当するセクションを決めてコーディングを行いました。<br />
+                  サイトを閲覧するユーザーが楽しめるようにユーザーも画像やテキストを追加したり、チャット機能を作り交流できたりするサイトになりました。
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="process-step">
+            <div class="process-container">
+              <div class="process-image-wrapper">
+                <img
+                  src="./images/sakuhinn4.png"
+                  alt="完成画像"
+                  class="process-image"
+                />
+              </div>
+              <div class="process-text-wrapper">
+                <h2 class="process-title">03. 完成</h2>
+                <p class="process-description">
+                  チームで協力して細部までこだわり完成させました。<br />
+                  ユーザーが楽しめるような工夫を凝らしたサイトが制作できたと思います。
+                </p>
+                <a
+                  href="https://fumoto0226.github.io/mms/"
+                  class="site-button"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >サイトを見る</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="process-nav-buttons">
+          <button
+            class="process-prev-btn"
+            onclick="scrollProcess('project4-scroll', -1)"
+          >
+            前へ
+          </button>
+          <button
+            class="process-next-btn"
+            onclick="scrollProcess('project4-scroll', 1)"
+          >
+            次へ
+          </button>
+        </div>
+      </section>
+
+      <!-- Project 05 プロセスセクション -->
+      <section class="section process-project-section" id="project5-process">
+        <div class="process-project-header">
+          <h2 class="process-project-title">Project 05 - parallax-site</h2>
+        </div>
+        <div class="process-horizontal-scroll" id="project5-scroll">
+          <div class="process-step">
+            <div class="process-container">
+              <div class="process-image-wrapper">
+                <img
+                  src="./images/sakuhinn5.png"
+                  alt="デザイン画像"
+                  class="process-image"
+                />
+              </div>
+              <div class="process-text-wrapper">
+                <h2 class="process-title">01. デザイン</h2>
+                <p class="process-description">
+                  パララックス効果を意識したデザインを作成しました。<br />
+                  スクロールアニメーションを考慮したデザインにしました。
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="process-step">
+            <div class="process-container">
+              <div class="process-image-wrapper">
+                <img
+                  src="./images/sakuhinn5.png"
+                  alt="コーディング画像"
+                  class="process-image"
+                />
+              </div>
+              <div class="process-text-wrapper">
+                <h2 class="process-title">02. コーディング</h2>
+                <p class="process-description">
+                  授業で学習したパララックス機能を実装しました。
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="process-step">
+            <div class="process-container">
+              <div class="process-image-wrapper">
+                <img
+                  src="./images/sakuhinn5.png"
+                  alt="完成画像"
+                  class="process-image"
+                />
+              </div>
+              <div class="process-text-wrapper">
+                <h2 class="process-title">03. 完成</h2>
+                <p class="process-description">
+                  パララックス効果を活用したサイトが完成しました。
+                </p>
+                <a
+                  href="https://mayukitsuruta.github.io/Artist-REIRIE/"
+                  class="site-button"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >サイトを見る</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="process-nav-buttons">
+          <button
+            class="process-prev-btn"
+            onclick="scrollProcess('project5-scroll', -1)"
+          >
+            前へ
+          </button>
+          <button
+            class="process-next-btn"
+            onclick="scrollProcess('project5-scroll', 1)"
+          >
+            次へ
+          </button>
+        </div>
+      </section>
+
+      <!-- Project 06 プロセスセクション -->
+      <section class="section process-project-section" id="project6-process">
+        <div class="process-project-header">
+          <h2 class="process-project-title">Project 06 - cafe-site</h2>
+        </div>
+        <div class="process-horizontal-scroll" id="project6-scroll">
+          <div class="process-step">
+            <div class="process-container">
+              <div class="process-image-wrapper">
+                <img
+                  src="./images/sakuhinn6design.png"
+                  alt="デザイン画像"
+                  class="process-image"
+                />
+                <div class="scroll-arrow-hint">
+                  <svg
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M7 10L12 15L17 10"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </div>
+              </div>
+              <div class="process-text-wrapper">
+                <h2 class="process-title">01. デザイン</h2>
+                <p class="process-description">
+                  カフェの紹介サイトのデザインをfigmaで作成しました。<br />
+                  左の画像が実際のデザイン案です。
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="process-step">
+            <div class="process-container">
+              <div class="process-image-wrapper">
+                <img
+                  src="./images/sakuhinn6-2.png"
+                  alt="コーディング画像"
+                  class="process-image"
+                />
+              </div>
+              <div class="process-text-wrapper">
+                <h2 class="process-title">02. コーディング</h2>
+                <p class="process-description">
+                  HTML、CSS、JavaScriptを使用して実装しました。<br />
+                  デザイン案を実際に制作してみると色合いが暗く、朝カフェのイメージが湧きづらいので少し変更を加えました。<br />
+                  アニメーションはホバー時などに使用し、ごちゃごちゃせずすっきりとした印象にしたかったので控え目に入れるように工夫しました。
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="process-step">
+            <div class="process-container">
+              <div class="process-image-wrapper">
+                <img
+                  src="./images/sakuhinn6.png"
+                  alt="完成画像"
+                  class="process-image"
+                />
+              </div>
+              <div class="process-text-wrapper">
+                <h2 class="process-title">03. 完成</h2>
+                <p class="process-description">
+                  朝から営業しているカフェがコンセプトなので明るめの雰囲気のカフェサイトが完成したと思います。
+                </p>
+                <a
+                  href="https://mayukitsuruta.github.io/WD16-cafe/"
+                  class="site-button"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >サイトを見る</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="process-nav-buttons">
+          <button
+            class="process-prev-btn"
+            onclick="scrollProcess('project6-scroll', -1)"
+          >
+            前へ
+          </button>
+          <button
+            class="process-next-btn"
+            onclick="scrollProcess('project6-scroll', 1)"
+          >
+            次へ
+          </button>
+        </div>
+      </section>
+
+      <!-- Project 07 プロセスセクション -->
+      <section class="section process-project-section" id="project7-process">
+        <div class="process-project-header">
+          <h2 class="process-project-title">Project 07 - boulangerie-site</h2>
+        </div>
+        <div class="process-horizontal-scroll" id="project7-scroll">
+          <div class="process-step">
+            <div class="process-container">
+              <div class="process-image-wrapper">
+                <img
+                  src="./images/sakuhinn7design.png"
+                  alt="デザイン画像"
+                  class="process-image"
+                />
+                <div class="scroll-arrow-hint">
+                  <svg
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M7 10L12 15L17 10"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </div>
+              </div>
+              <div class="process-text-wrapper">
+                <h2 class="process-title">01. デザイン</h2>
+                <p class="process-description">
+                  渋谷にあるフランスパンの専門店がコンセプトのサイトです。<br />
+                  figmaでデザインを作成し、茶色系統で落ち着いた配色にしました。<br />
+                  左の画像がデザインカンプになります。
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="process-step">
+            <div class="process-container">
+              <div class="process-image-wrapper">
+                <img
+                  src="./images/sakuhinn7menu.png"
+                  alt="コーディング画像"
+                  class="process-image"
+                />
+              </div>
+              <div class="process-text-wrapper">
+                <h2 class="process-title">02. コーディング</h2>
+                <p class="process-description">
+                  HTML、CSS、JavaScriptを使用して実装しました。<br />
+                  拘った点は、メニューカードをホバーするとパンの紹介が表示されるようにしたことと、お気に入りのパンを登録したことで、ユーザーが自分好みのパンを見つけやすくしたことです。
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="process-step">
+            <div class="process-container">
+              <div class="process-image-wrapper">
+                <img
+                  src="./images/sakuhinn7.png"
+                  alt="完成画像"
+                  class="process-image"
+                />
+              </div>
+              <div class="process-text-wrapper">
+                <h2 class="process-title">03. 完成</h2>
+                <p class="process-description">
+                  実際にサイトを作る際には、視覚的に情報が伝わりやすいかどうかを意識しました。<br />
+                  キャッチコピーなど人の目を引く言葉を考えることが好きなので、こちらのサイトのテキスト文を考えるのも楽しかったです。
+                </p>
+                <a
+                  href="https://mayukitsuruta.github.io/WD16-panya/"
+                  class="site-button"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >サイトを見る</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="process-nav-buttons">
+          <button
+            class="process-prev-btn"
+            onclick="scrollProcess('project7-scroll', -1)"
+          >
+            前へ
+          </button>
+          <button
+            class="process-next-btn"
+            onclick="scrollProcess('project7-scroll', 1)"
+          >
+            次へ
+          </button>
+        </div>
+      </section>
+    </div>
+
+    <!-- スクロールインジケーター -->
+    <div class="scroll-indicator">
+      <div class="scroll-dot active" data-section="project1-process"></div>
+      <div class="scroll-dot" data-section="project2-process"></div>
+      <div class="scroll-dot" data-section="project3-process"></div>
+      <div class="scroll-dot" data-section="project4-process"></div>
+      <div class="scroll-dot" data-section="project5-process"></div>
+      <div class="scroll-dot" data-section="project6-process"></div>
+      <div class="scroll-dot" data-section="project7-process"></div>
+    </div>
+
+    <script src="process.js"></script>
+  </body>
+</html>
