@@ -219,6 +219,78 @@ html, body {
     color: #666;
 }
 
+/* トップ（hero）背景：top1〜4を2x2で表示 */
+#home {
+    overflow: hidden;
+}
+
+.hero-bg {
+    position: absolute;
+    inset: 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 3px;
+    padding: 3px;
+    z-index: 0;
+}
+
+.hero-bg-cell {
+    position: relative;
+    background-image: var(--bg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    animation: heroCellIn 1.2s cubic-bezier(0.4, 0, 0.2, 1) backwards;
+}
+
+.hero-bg-cell:nth-child(1) { animation-delay: 0s; }
+.hero-bg-cell:nth-child(2) { animation-delay: 0.08s; }
+.hero-bg-cell:nth-child(3) { animation-delay: 0.16s; }
+.hero-bg-cell:nth-child(4) { animation-delay: 0.24s; }
+
+/* 下2枚は写る位置をほんの少し下げる */
+.hero-bg-cell:nth-child(3),
+.hero-bg-cell:nth-child(4) {
+    background-position: center 38%;
+}
+
+.hero-bg-cell::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.08) 0%, rgba(0, 0, 0, 0.2) 100%);
+    mix-blend-mode: multiply;
+}
+
+#home .section-content {
+    position: relative;
+    z-index: 1;
+}
+
+#home .main-title,
+#home .name,
+#home .subtitle,
+#home .scroll-arrow {
+    color: #fff;
+    text-shadow: 0 2px 20px rgba(0, 0, 0, 0.4);
+}
+
+#home .scroll-indicator-bottom .subtitle {
+    color: rgba(255, 255, 255, 0.9);
+}
+
+@keyframes heroCellIn {
+    from {
+        opacity: 0;
+        transform: scale(1.08);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
 /* ホームセクション */
 .main-title {
     font-size: 72px;
